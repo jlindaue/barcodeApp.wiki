@@ -6,5 +6,5 @@ The app will allow me to supermarket products and upload the products to databas
 
 ## Used APIs:
 1. Barcode scanner API: probably https://www.npmjs.com/package/quagga-scanner
-2. Openfood facts API or APIs of concrete supermarkets to find product details
-3. My own backend API for storing the results to DB
+2. Openfood facts API to find product details
+3. My own backend API for storing the products to DB
