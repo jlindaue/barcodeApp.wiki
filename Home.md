@@ -1,8 +1,8 @@
 Welcome to the barcodeApp wiki!
 
-# Planned functionality
+# Functionality
 This apps purpose is to help populating product database that I will need in my master thesis.
-The app will allow me to supermarket products and upload the products to database. 
+The app will allow me to scan supermarket products and upload the products to database. 
 
 ## Used APIs:
 1. Barcode scanner API: probably https://www.npmjs.com/package/quagga-scanner
